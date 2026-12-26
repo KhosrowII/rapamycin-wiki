@@ -1,6 +1,6 @@
 # Lifespan.wiki
 
-[Open the trial finder](https://lifespan-trial-finder.quiet-macaw-6492.chatgpt.site/) · [Calendar](https://lifespan-trial-finder.quiet-macaw-6492.chatgpt.site/#calendar) · [Evidence](https://lifespan-trial-finder.quiet-macaw-6492.chatgpt.site/#evidence) · [Report a correction](https://github.com/KhosrowII/rapamycin-wiki/issues/new?template=correction.yml)
+[Open the trial finder](https://lifespan.wiki/) · [Calendar](https://lifespan.wiki/#calendar) · [Evidence](https://lifespan.wiki/#evidence) · [Report a correction](https://github.com/KhosrowII/rapamycin-wiki/issues/new?template=correction.yml)
 
 Find selected human studies on aging, compare locations and commitments, and prepare questions for the study coordinator. Age and location filters stay in your browser. A listing cannot confirm enrollment, eligibility, safety or benefit.
 
