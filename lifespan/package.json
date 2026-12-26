@@ -1,0 +1,13 @@
+{
+  "name": "lifespan-trial-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent aging research finder and evidence guide",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test.cjs && node test-feed.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}

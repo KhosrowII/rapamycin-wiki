@@ -1,0 +1,330 @@
+[
+  {
+    "id": "rapamycin",
+    "name": "Rapamycin",
+    "question": "What was the primary outcome in the PEARL trial of rapamycin?",
+    "answers": [
+      "How long people lived",
+      "Change in visceral fat",
+      "Change in grip strength"
+    ],
+    "correct": 1,
+    "explanation": "Researchers tracked fat around the internal organs. After 48 weeks, the difference between groups was not statistically significant.",
+    "human": {
+      "label": "Main tests inconclusive",
+      "finding": "In PEARL, the change in visceral fat after 48 weeks did not differ significantly from placebo. In RAPA-EX-01, adding rapamycin to exercise did not improve chair-stand performance in 40 older adults.",
+      "limitations": "Neither trial measured lifespan. RAPA-EX-01 recorded more adverse events with rapamycin, including one serious infection possibly linked to treatment.",
+      "sources": [
+        {
+          "title": "PEARL · Aging, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+        },
+        {
+          "title": "RAPA-EX-01 · JCSM, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41985884/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Longer lifespan",
+      "finding": "At three research sites, mice lived longer even when treatment began at 600 days of age. In a separate experiment starting at nine months, median lifespan rose by 10% in males and 18% in females.",
+      "limitations": "These percentages describe specific mouse groups. They cannot predict how long a person would live.",
+      "sources": [
+        {
+          "title": "Late start · Nature, 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+        },
+        {
+          "title": "Three-site study · J Gerontol A, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20974732/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "exercise",
+    "name": "Structured exercise",
+    "question": "How did the LIFE trial define major mobility disability?",
+    "answers": [
+      "Loss of ability to walk 400 metres",
+      "A drop in grip strength",
+      "Needing help to climb stairs"
+    ],
+    "correct": 0,
+    "explanation": "Participants could walk 400 metres at the start. About five fewer people per 100 lost that ability in the exercise group than in the health education group.",
+    "human": {
+      "label": "Mobility benefit",
+      "finding": "In the LIFE trial of 1,635 adults aged 70–89, 30.1% in the exercise group lost the ability to walk 400 metres, compared with 35.5% in the health education group over an average of 2.6 years.",
+      "limitations": "In Generation 100, five years of supervised training showed no clear survival advantage over advice to follow physical activity guidelines. Both groups could exercise.",
+      "sources": [
+        {
+          "title": "LIFE · JAMA, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24866862/"
+        },
+        {
+          "title": "Generation 100 · BMJ, 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33028588/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Function improved",
+      "finding": "Male mice with running wheels kept more strength and coordination as they aged. Another study found less frailty in older mice that had swum regularly when young.",
+      "limitations": "Neither experiment showed a longer lifespan. Both used the same strain of laboratory mouse.",
+      "sources": [
+        {
+          "title": "Wheel running · Longev Healthspan, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24472376/"
+        },
+        {
+          "title": "Early swimming · Nature Communications, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40634291/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "metformin",
+    "name": "Metformin",
+    "question": "What did the Diabetes Prevention Program find in the metformin group?",
+    "answers": [
+      "Fewer cancer deaths",
+      "Fewer cardiovascular deaths",
+      "Fewer new cases of diabetes"
+    ],
+    "correct": 2,
+    "explanation": "Fewer people developed diabetes. Researchers found no statistically significant difference in deaths overall, from cancer or from cardiovascular disease.",
+    "human": {
+      "label": "No clear survival gain",
+      "finding": "The Diabetes Prevention Program followed people at high risk of type 2 diabetes. Those assigned to metformin developed diabetes less often. Death rates were similar to placebo over a median of 21 years.",
+      "limitations": "This study focused on people at high diabetes risk. A separate trial in older adults with frailty or early signs of frailty found no improvement in walking speed and reported poor tolerance.",
+      "sources": [
+        {
+          "title": "Diabetes Prevention Program · Diabetes Care, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34697033/"
+        },
+        {
+          "title": "MET-PREVENT · Lancet Healthy Longevity, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40147475/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Mixed findings",
+      "finding": "One study reported longer life in male mice starting metformin in middle age. A later study in genetically diverse mice found no statistically significant increase with metformin alone.",
+      "limitations": "In the first experiment a higher dose was toxic. Results varied with how researchers tested the drug.",
+      "sources": [
+        {
+          "title": "Midlife treatment · Nature Communications, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23900241/"
+        },
+        {
+          "title": "Follow-up testing · Aging Cell, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27312235/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "acarbose",
+    "name": "Acarbose",
+    "question": "Which outcome was the main test of success in the ACE acarbose trial?",
+    "answers": [
+      "New cases of diabetes",
+      "A group of cardiovascular events",
+      "Change in body weight"
+    ],
+    "correct": 1,
+    "explanation": "The main measure combined five cardiovascular events, including heart attack and stroke. It showed no significant difference, even though fewer participants developed diabetes.",
+    "human": {
+      "label": "Fewer diabetes cases",
+      "finding": "In ACE, 6,522 people in China had coronary heart disease and impaired glucose tolerance. Over a median of five years, 13% on acarbose developed diabetes compared with 16% on placebo.",
+      "limitations": "Preventing diabetes was a secondary outcome. The trial found no significant reduction in its main measure of cardiovascular events or in deaths from all causes.",
+      "sources": [
+        {
+          "title": "ACE · Lancet Diabetes & Endocrinology, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28917545/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Larger gain in males",
+      "finding": "In one experiment, median lifespan rose 22% in male mice and 5% in females. A follow-up study also found larger increases in males.",
+      "limitations": "The size of the effect differed between studies. Combining males and females would conceal an important difference.",
+      "sources": [
+        {
+          "title": "First experiment · Aging Cell, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24245565/"
+        },
+        {
+          "title": "Follow-up experiment · Aging Cell, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30688027/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nr",
+    "name": "Nicotinamide riboside",
+    "question": "Who took part in the NICE trial of nicotinamide riboside?",
+    "answers": [
+      "People with peripheral artery disease",
+      "Healthy endurance athletes",
+      "People recovering from a wrist fracture"
+    ],
+    "correct": 0,
+    "explanation": "Participants had reduced blood flow in their legs. The study tested how far they could walk in six minutes. Its results may not apply to people without that condition.",
+    "human": {
+      "label": "Early mobility finding",
+      "finding": "In a 90-person study of peripheral artery disease, people taking nicotinamide riboside (NR) gained 7 metres on a six-minute walk after six months. The placebo group lost 10.6 metres on average.",
+      "limitations": "This preliminary finding needs confirmation. A separate study found higher levels of NAD+, a molecule involved in energy use. Neither study measured lifespan.",
+      "sources": [
+        {
+          "title": "NICE · Nature Communications, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38871717/"
+        },
+        {
+          "title": "NR and NAD+ · Nature Communications, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29599478/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Mixed findings",
+      "finding": "One experiment reported longer survival in aged mice given NR. A later study in genetically diverse mice found no significant increase in lifespan in either sex.",
+      "limitations": "The teams tested different groups of mice. The first result does not establish a consistent effect across settings.",
+      "sources": [
+        {
+          "title": "NR in older mice · Science, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27127236/"
+        },
+        {
+          "title": "Multisite testing · Aging Cell, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33788371/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "resveratrol",
+    "name": "Resveratrol",
+    "question": "In which setting did the 2006 mouse study find a survival benefit from resveratrol?",
+    "answers": [
+      "After exercise training",
+      "During calorie restriction",
+      "On a high-calorie diet"
+    ],
+    "correct": 2,
+    "explanation": "Mice on a high-calorie diet survived longer with resveratrol than mice on the same diet without it. A separate study in genetically diverse mice did not find a survival advantage.",
+    "human": {
+      "label": "No clear insulin effect",
+      "finding": "In a six-month trial with 41 participants who completed follow-up, resveratrol did not improve insulin sensitivity compared with placebo. A 12-week trial in postmenopausal women also found no improvement.",
+      "limitations": "The six-month study did report lower HbA1c, a measure of blood sugar over time. The trials were too short to assess lifespan.",
+      "sources": [
+        {
+          "title": "Six-month trial · American Journal of Clinical Nutrition, 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32492138/"
+        },
+        {
+          "title": "Postmenopausal women · Cell Metabolism, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23102619/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Results vary by study",
+      "finding": "Resveratrol improved survival in mice eating a high-calorie diet. In a separate experiment with genetically diverse mice, researchers found no significant survival benefit in males or females.",
+      "limitations": "The studies differed in diet and mouse genetics, so the contrast cannot be attributed to diet alone.",
+      "sources": [
+        {
+          "title": "High-calorie diet · Nature, 2006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17086191/"
+        },
+        {
+          "title": "Three-site study · J Gerontol A, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20974732/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "calorie-restriction",
+    "name": "Calorie restriction",
+    "question": "Which trade-off did researchers observe in people in the CALERIE trial?",
+    "answers": [
+      "Higher blood pressure",
+      "Lower bone density",
+      "Higher LDL cholesterol"
+    ],
+    "correct": 1,
+    "explanation": "The group eating fewer calories had lower bone density at several sites, including the hip. Cardiovascular risk markers alone would miss this trade-off.",
+    "human": {
+      "label": "Benefits and trade-offs",
+      "finding": "In CALERIE, healthy adults aged 21–50 who reduced calorie intake saw improvements in blood pressure and LDL cholesterol. The group also had lower bone density at the hip and spine than the comparison group.",
+      "limitations": "The trial did not measure lifespan. Its participants were young or middle-aged, so it cannot tell us the balance of benefits and harms in older adults.",
+      "sources": [
+        {
+          "title": "CALERIE risk factors · Lancet Diabetes & Endocrinology, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31303390/"
+        },
+        {
+          "title": "CALERIE safety · Oncotarget, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26992237/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Varies by genetics",
+      "finding": "In a study of 960 genetically diverse female mice, calorie restriction increased lifespan on average. A separate comparison of 41 inbred strains found that some lived shorter lives under restriction.",
+      "limitations": "Genes mattered. In the larger experiment, mice on the most restricted diet also lost lean tissue.",
+      "sources": [
+        {
+          "title": "Genetically diverse mice · Nature, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39385029/"
+        },
+        {
+          "title": "Comparison of 41 strains · Aging Cell, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19878144/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canagliflozin",
+    "name": "Canagliflozin",
+    "question": "What happened when researchers started canagliflozin in 16-month-old mice?",
+    "answers": [
+      "Both sexes lived longer",
+      "Only females lived longer",
+      "Males lived longer, females died sooner"
+    ],
+    "correct": 2,
+    "explanation": "In the late-start experiment, lifespan rose in males and fell in females. A single average could hide this difference.",
+    "human": {
+      "label": "Kidney benefit",
+      "finding": "CREDENCE studied 4,401 people with type 2 diabetes and chronic kidney disease. Those taking canagliflozin had a lower risk of kidney failure than those taking placebo over a median follow-up of 2.6 years.",
+      "limitations": "The trial enrolled people whose kidneys were already affected and leaking protein into their urine. It cannot establish a lifespan benefit for healthy adults.",
+      "sources": [
+        {
+          "title": "CREDENCE · New England Journal of Medicine, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30990260/"
+        }
+      ]
+    },
+    "mouse": {
+      "label": "Opposite effects",
+      "finding": "Starting treatment at seven months extended lifespan in males, with no clear benefit in females. When treatment began at 16 months in another study, males lived longer and females lived shorter lives.",
+      "limitations": "The late-start result illustrates why age at treatment and sex matter when comparing these experiments.",
+      "sources": [
+        {
+          "title": "Early treatment · JCI Insight, 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+        },
+        {
+          "title": "Later treatment · GeroScience, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38753230/"
+        }
+      ]
+    }
+  }
+]

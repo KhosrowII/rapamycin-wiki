@@ -1,0 +1,57 @@
+name: Refresh Lifespan trials
+
+on:
+  schedule:
+    - cron: '17 15 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'lifespan/**'
+      - '.github/workflows/lifespan.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: lifespan-registry
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'KhosrowII/rapamycin-wiki' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: lifespan
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read last successful publication
+        run: |
+          git fetch --no-tags origin refs/heads/lifespan-data
+          git worktree add --detach "$RUNNER_TEMP/feed" FETCH_HEAD
+          node --version
+          python3 --version
+      - name: Check pipeline and download a consistent registry snapshot
+        run: |
+          python3 -B -m unittest discover -s data
+          cp "$RUNNER_TEMP/feed/receipt.json" data/receipt.json
+          for attempt in 1 2 3; do
+            if python3 -B data/update.py; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep $((attempt * 25))
+          done
+          python3 -B data/update.py --check
+      - name: Build and test the updated finder
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+      - name: Publish only validated registry data and a dated receipt
+        run: |
+          cp portable/snapshot.json data/receipt.json "$RUNNER_TEMP/feed/"
+          cd "$RUNNER_TEMP/feed"
+          git add -- snapshot.json receipt.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh ClinicalTrials.gov listings $(date -u +%F)"
+          git push origin HEAD:refs/heads/lifespan-data
+          node -e "const r = require('./receipt.json'); console.log('Registry processed', r.asOf, '· Retrieved', r.fetchedAt, '· Studies', r.counts.total, '· Guides awaiting review', r.counts.awaitingReview)" >> "$GITHUB_STEP_SUMMARY"

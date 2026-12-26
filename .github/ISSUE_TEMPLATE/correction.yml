@@ -1,0 +1,22 @@
+name: Report a correction
+description: Flag a registry discrepancy, missing trial, broken link or evidence error.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Please omit personal health information, contact details, patient stories and private correspondence. For questions about enrollment, contact the study team through ClinicalTrials.gov.
+  - type: input
+    id: reference
+    attributes:
+      label: Study ID, paper or page
+      placeholder: NCT number, PMID or public URL
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change?
+      description: Please include a link to the public registry record or paper that supports your correction.
+    validations:
+      required: true

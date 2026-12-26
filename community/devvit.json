@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "what-held-up",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": { "entry": "index.html", "height": "tall" }
+    }
+  },
+  "server": { "dir": "dist/server", "entry": "index.js" },
+  "permissions": {
+    "reddit": { "enable": true, "scope": "user" },
+    "http": { "enable": false },
+    "media": false, "payments": false, "redis": false, "realtime": false
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Create a What held up? quiz post",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/create-quiz"
+      }
+    ]
+  },
+  "scripts": { "build": "npm run build", "dev": "npm run watch" }
+}

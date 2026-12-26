@@ -1,0 +1,19 @@
+{
+  "name": "what-held-up",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Moderator-posted, offline educational research quiz for Devvit Web.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "import": "node scripts/import.mjs",
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@devvit/web": "0.15.9"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

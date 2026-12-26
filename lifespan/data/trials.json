@@ -1,0 +1,1722 @@
+{
+  "asOf": "2026-12-22",
+  "fetchedAt": "2026-12-26T04:40:43+00:00",
+  "source": "ClinicalTrials.gov",
+  "trials": [
+    {
+      "id": "NCT06658093",
+      "url": "https://clinicaltrials.gov/study/NCT06658093",
+      "title": "RESTOR · Rapamycin and everolimus",
+      "officialTitle": "RESTOR [Rapamycin and Everolimus Study Towards Older Rejuvenation]: An Exploratory PK/PD Study of mTOR Inhibition in Older Human Subjects",
+      "category": "Medication",
+      "intervention": "Rapamycin (sirolimus) or everolimus",
+      "summary": "How do two drugs that affect the mTOR pathway change cell activity in older adults?",
+      "eligibility": "People living in the community with stable health. Diabetes or use of glucose-lowering drugs excludes participation.",
+      "commitment": "One study group per person. Blood testing over about 12 weeks or 12 months, depending on the group. Some participants receive a placebo.",
+      "outcome": "Drug levels and mTOR activity in blood cells",
+      "note": "",
+      "conditions": [
+        "Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 65,
+      "maxAge": 90,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "The University of Texas Health Science Center at San Antonio",
+      "verified": "2026-05",
+      "updated": "2026-06-01",
+      "enrollment": 194,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "The University of Texas Health Science Center at San Antonio",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "78229",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Dean L Kellogg Jr.,, MD PhD",
+              "phone": "210-617-5197",
+              "email": "kelloggd@uthscsa.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Dean L Kellogg, Jr, MD PhD",
+          "phone": "(210) 617 5197",
+          "email": "kelloggd@uthscsa.edu"
+        },
+        {
+          "name": "Ellen Kraig, PhD",
+          "phone": "(210) 367-3171",
+          "email": "kraig@uthscsa.edu"
+        }
+      ],
+      "start": "2026-03-04",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2028-07",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-07",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT06516146",
+      "url": "https://clinicaltrials.gov/study/NCT06516146",
+      "title": "Impact 360 · Exercise, nutrition and mindfulness",
+      "officialTitle": "Impact 360 Study for Healthy Agers",
+      "category": "Lifestyle",
+      "intervention": "Exercise, mindfulness and nutrition",
+      "summary": "Does combining these three approaches change thinking skills and other measures of health?",
+      "eligibility": "A smartphone that supports the Fitbit app is required. People with a diagnosed brain disorder or a condition preventing exercise are excluded.",
+      "commitment": "A six-month program with assessments and three one-hour online exercise classes each week. One group waits six months before beginning. Confirm in-person visits with the site.",
+      "outcome": "Scores on several thinking and memory tests",
+      "note": "",
+      "conditions": [
+        "Healthy Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 50,
+      "maxAge": 75,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of British Columbia",
+      "verified": "2026-02",
+      "updated": "2026-03-23",
+      "enrollment": 60,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of British Colombia",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada",
+          "zip": "V6T 1Z3",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Madeleine Powell",
+              "phone": "(604) 822-8691",
+              "email": "madeleine.powell@ubc.ca"
+            },
+            {
+              "name": "Annie Kuan",
+              "phone": "(604) 827-0576",
+              "email": "annie.kuan@ubc.ca"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Jeffrey Kelly, MSc",
+          "phone": "6048274230",
+          "email": "jeffrey.kelly@ubc.ca"
+        },
+        {
+          "name": "Annie Kuan",
+          "phone": "(604) 827-0576",
+          "email": "annie.kuan@ubc.ca"
+        }
+      ],
+      "start": "2024-01-24",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-02-20",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-01-05",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT05949658",
+      "url": "https://clinicaltrials.gov/study/NCT05949658",
+      "title": "RAP PAC · Safety of two mTOR drugs",
+      "officialTitle": "Safer mTOR Inhibition for Human Geroprotection",
+      "category": "Medication",
+      "intervention": "Sirolimus (rapamycin) or everolimus",
+      "summary": "How well do adults without major chronic conditions tolerate these medications?",
+      "eligibility": "Participants must be able to take oral medication and answer calls. Heart disease and certain other chronic conditions are excluded.",
+      "commitment": "Six weeks of study medication. Screening and follow-up visits can bring total participation to 17 weeks.",
+      "outcome": "Side effects severe enough to limit treatment",
+      "note": "",
+      "conditions": [
+        "Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 55,
+      "maxAge": 89,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Wisconsin, Madison",
+      "verified": "2026-02",
+      "updated": "2026-12-16",
+      "enrollment": 72,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of Wisconsin",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States",
+          "zip": "53705",
+          "status": "RECRUITING",
+          "contacts": [],
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Brittany Grasso",
+          "phone": "608-263-2386",
+          "email": "rap_pac@medicine.wisc.edu"
+        }
+      ],
+      "start": "2024-05-15",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-03",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-12",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT05483465",
+      "url": "https://clinicaltrials.gov/study/NCT05483465",
+      "title": "Nicotinamide riboside and brain blood flow",
+      "officialTitle": "Effects of NAD Restoration on Neurovascular Coupling in Community Dwelling Older Adults",
+      "category": "Supplements",
+      "intervention": "Nicotinamide riboside (NR) or placebo",
+      "summary": "Does a form of vitamin B3 affect how blood flow responds to brain activity?",
+      "eligibility": "Requires reading and writing in English, adequate vision and hearing, and a minimum score on a thinking skills test.",
+      "commitment": "Eight weeks of daily pills with measurements of blood flow in the brain and eyes.",
+      "outcome": "Changes in blood flow during brain activity",
+      "note": "",
+      "conditions": [
+        "Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 60,
+      "maxAge": 85,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Oklahoma",
+      "verified": "2026-03",
+      "updated": "2026-04-01",
+      "enrollment": 214,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of Oklahoma Health Sciences Center",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States",
+          "zip": "73117",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Andriy Yabluchanskiy, MD, PhD",
+              "phone": "405-271-8130",
+              "email": "andriy-yabluchanskiy@ouhsc.edu"
+            },
+            {
+              "name": "Peter Mukli, MD, PhD",
+              "phone": "405-271-8000 ext. 47097",
+              "email": "peter-mukli@ouhsc.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Andriy Yabluchanskiy, MD, PhD",
+          "phone": "405-271-7622",
+          "email": "andriy-yabluchanskiy@ouhsc.edu"
+        }
+      ],
+      "start": "2023-05-03",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-06",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-12",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT06727305",
+      "url": "https://clinicaltrials.gov/study/NCT06727305",
+      "title": "How older adults process mTOR drugs",
+      "officialTitle": "Characterization of mTOR Inhibitor Pharmacokinetics and Pharmacodynamics in Older Adults .",
+      "category": "Medication",
+      "intervention": "Sirolimus (rapamycin) or everolimus",
+      "summary": "Researchers measure how drug levels change over time and look for effects on aging-related markers.",
+      "eligibility": "Community residents able to follow study procedures. Exclusions include chronic liver disease, uncontrolled high blood pressure and planned major surgery.",
+      "commitment": "Repeated blood samples, including measurements over a 24-hour period for sirolimus. A follow-up assessment is planned at three months.",
+      "outcome": "Peak and minimum drug concentrations in blood",
+      "note": "",
+      "conditions": [
+        "Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 65,
+      "maxAge": 80,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Texas Southwestern Medical Center",
+      "verified": "2026-06",
+      "updated": "2026-06-25",
+      "enrollment": 60,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "UT Southwestern Medical Center",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "75390",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Rhoda Annoh Gordon, PharmD, MPH",
+              "phone": "2146457108",
+              "email": "Rhoda.annohgordon@utsouthwestern.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Irina Timofte, MD, MS",
+          "phone": "2163347534",
+          "email": "Irina.Timofte@utsouthwestern.edu"
+        }
+      ],
+      "start": "2026-05-11",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-09-01",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-11-13",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07231783",
+      "url": "https://clinicaltrials.gov/study/NCT07231783",
+      "title": "Urolithin A and muscle strength",
+      "officialTitle": "A Confirmatory, Randomised, Double-Blind, Placebo-Controlled, Parallel Study to Assess the Effects of a Dietary Supplement Containing Urolithin A (Mitopure®) on Muscle Strength and Performance in Healthy Middle-Aged Adults",
+      "category": "Supplements",
+      "intervention": "Urolithin A or placebo",
+      "summary": "Can a supplement change muscle strength and exercise performance in middle age?",
+      "eligibility": "Healthy adults with a BMI of 25–34.9, low physical activity and a low score on an exercise capacity test.",
+      "commitment": "Daily supplement or placebo for six months, exercise tests and strength measurements.",
+      "outcome": "Knee bending strength after six months",
+      "note": "",
+      "conditions": [
+        "Healthy Aging",
+        "Muscle Function"
+      ],
+      "status": "RECRUITING",
+      "minAge": 40,
+      "maxAge": 65,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Amazentis SA",
+      "verified": "2025-12",
+      "updated": "2026-03-31",
+      "enrollment": 120,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Atlantia Clinical Trials",
+          "city": "Cork",
+          "state": "",
+          "country": "Ireland",
+          "zip": "T23 R50R",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Nontokozo Yusuff, MD",
+              "phone": "+353 (0) 21-430-7442",
+              "email": "nyusuff@atlantiatrials.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 51.89797,
+            "lon": -8.47061
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Brad Currier, PhD",
+          "phone": "+41 215521272",
+          "email": "bcurrier@timeline.com"
+        }
+      ],
+      "start": "2025-12-10",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-10-31",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-10-31",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT05237687",
+      "url": "https://clinicaltrials.gov/study/NCT05237687",
+      "title": "Sirolimus and physical function",
+      "officialTitle": "Sirolimus in Older Adults- Randomized Trial Assessing the Improvement in Phenotypic/Functional Biomarkers of Aging",
+      "category": "Medication",
+      "intervention": "Sirolimus (rapamycin) or usual care",
+      "summary": "Does adding sirolimus to usual care change signs of physical decline over one year?",
+      "eligibility": "Women must be postmenopausal or surgically sterilized. Certain heart, kidney and liver conditions exclude participation.",
+      "commitment": "Function tests every three months for one year. The medication group has frequent blood tests, a diary and phone check-ins.",
+      "outcome": "Functional measures and biomarkers of aging",
+      "note": "",
+      "conditions": [
+        "Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 65,
+      "maxAge": 80,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Irina Timofte",
+      "verified": "2025-11",
+      "updated": "2026-06-25",
+      "enrollment": 10,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "UT Southwestern Medical Center",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "75390",
+          "status": "RECRUITING",
+          "contacts": [],
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Irina Timofte",
+          "phone": "2163347534",
+          "email": "Irina.Timofte@utsouthwestern.edu"
+        }
+      ],
+      "start": "2026-03-31",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-11",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-01",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07456449",
+      "url": "https://clinicaltrials.gov/study/NCT07456449",
+      "title": "Collagen peptides and cellular aging",
+      "officialTitle": "Collagen Peptides and Cellular Aging: a Randomized, Placebo-controlled Intervention Study on Telomere Length, Inflammation, Body Composition, and Functional Capacity in Middle-aged and Older Adults",
+      "category": "Supplements",
+      "intervention": "Collagen peptides or placebo",
+      "summary": "Researchers measure telomeres, the protective ends of chromosomes, during a supplement study.",
+      "eligibility": "Independent adults with a BMI of 25–30, limited physical activity and no regular strength training in the previous six months.",
+      "commitment": "Daily supplement or placebo for 24 weeks, with lab measurements before and after.",
+      "outcome": "Telomere length, telomerase activity and signs of DNA oxidation",
+      "note": "",
+      "conditions": [
+        "Longevity",
+        "Healthy Aging",
+        "Biological Ageing"
+      ],
+      "status": "RECRUITING",
+      "minAge": 50,
+      "maxAge": 70,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Vienna",
+      "verified": "2026-01",
+      "updated": "2026-05-05",
+      "enrollment": 125,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of Vienna, NuTraLab",
+          "city": "Vienna",
+          "state": "State of Vienna",
+          "country": "Austria",
+          "zip": "1070",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Jana Schneider",
+              "phone": "+43-1-9909194-200",
+              "email": "jana.schneider@univie.ac.at"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Daniel König, Univ. Prof. Dr.",
+          "phone": "+43-1-4277-59130",
+          "email": "daniel.koenig@univie.ac.at"
+        }
+      ],
+      "start": "2026-04-22",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2028-02",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-08",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07220473",
+      "url": "https://clinicaltrials.gov/study/NCT07220473",
+      "title": "Tirzepatide and markers of biological age",
+      "officialTitle": "The Moody Longevity Trial: Tirzepatide to Slow Biological Aging",
+      "category": "Medication",
+      "intervention": "Tirzepatide or no study drug",
+      "summary": "A pilot study in adults who meet the criteria for weight-loss medication examines changes in biological age markers.",
+      "eligibility": "BMI of 30–35, or 27–35 with a weight-related condition. Some medicines must have been stable for at least 12 weeks.",
+      "commitment": "Random assignment to weekly injections or no study medication for 24 weeks, then 12 weeks of follow-up without the study drug.",
+      "outcome": "Changes in DNA methylation estimates of biological age",
+      "note": "",
+      "conditions": [
+        "Aging",
+        "LONGEVITY 1"
+      ],
+      "status": "RECRUITING",
+      "minAge": 55,
+      "maxAge": 70,
+      "sex": "ALL",
+      "healthy": false,
+      "sponsor": "The University of Texas Medical Branch, Galveston",
+      "verified": "2026-03",
+      "updated": "2026-03-24",
+      "enrollment": 90,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of Texas Medical Branch",
+          "city": "Galveston",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "77555",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Lamonne Crutcher",
+              "phone": "409-772-1619",
+              "email": "lmcrutch@utmb.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.30135,
+            "lon": -94.7977
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Lamonne Crutcher",
+          "phone": "(409)772-1619",
+          "email": "lmcrutch@utmb.edu"
+        }
+      ],
+      "start": "2026-02-27",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-11",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-01",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07466290",
+      "url": "https://clinicaltrials.gov/study/NCT07466290",
+      "title": "L-serine with or without strength training",
+      "officialTitle": "L-serine and Strength Training in the Elderly",
+      "category": "Exercise",
+      "intervention": "L-serine, L-serine with training or placebo",
+      "summary": "Does combining an amino acid with strength training change mental and physical performance?",
+      "eligibility": "Adults who can walk without aids and pass cognitive screening. Frequent strength training in the previous six months is an exclusion.",
+      "commitment": "A 48-week study with cognitive and fitness tests, blood tests and brain assessments. Only one group also receives strength training.",
+      "outcome": "Change in performance on cognitive tests",
+      "note": "",
+      "conditions": [
+        "Brain Health",
+        "Longevity",
+        "Cognitive Performance",
+        "Strength Training Effects",
+        "Healthy Ageing",
+        "Ageing",
+        "Cognition",
+        "Memory",
+        "Muscle Strength"
+      ],
+      "status": "RECRUITING",
+      "minAge": 65,
+      "maxAge": 85,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Vienna",
+      "verified": "2026-02",
+      "updated": "2026-03-12",
+      "enrollment": 126,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "NuTraLab",
+          "city": "Vienna",
+          "state": "State of Vienna",
+          "country": "Austria",
+          "zip": "1070",
+          "status": "RECRUITING",
+          "contacts": [],
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Karl-Heinz Wagner, Prof.",
+          "phone": "+43-1-4277-54930",
+          "email": "karl-heinz.wagner@univie.ac.at"
+        }
+      ],
+      "start": "2026-03",
+      "startType": "ESTIMATED",
+      "primaryCompletion": "2027-12",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-12",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07207044",
+      "url": "https://clinicaltrials.gov/study/NCT07207044",
+      "title": "FAXAge · Fasting and exercise",
+      "officialTitle": "FAXAGE: A Randomized, Controlled Clinical Trial Of Fasting And Exercise To Slow Aging In Humans",
+      "category": "Lifestyle",
+      "intervention": "Time-restricted eating, exercise or both",
+      "summary": "The study compares exercise, fasting, both together and a comparison group on measures of aging.",
+      "eligibility": "The intervention is for adults over 65. Younger adults over 20 may be in a separate reference group. Participants must be nonsmokers in generally good health.",
+      "commitment": "For the intervention groups, one year with testing at the start and at three, six and twelve months.",
+      "outcome": "Biological age estimated from DNA methylation",
+      "note": "The age range in the registry includes a separate reference group. Check which group is enrolling.",
+      "conditions": [
+        "Aging",
+        "Healthy Aging",
+        "Aging Frailty"
+      ],
+      "status": "RECRUITING",
+      "minAge": 20,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Copenhagen",
+      "verified": "2025-09",
+      "updated": "2026-01-28",
+      "enrollment": 240,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of Copenhagen",
+          "city": "Copenhagen",
+          "state": "Copenhagen N",
+          "country": "Denmark",
+          "zip": "2200",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Morten Scheibye-Knudsen, MD",
+              "phone": "+4542507060",
+              "email": "mscheibye@sund.ku.dk"
+            }
+          ],
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        }
+      ],
+      "contacts": [],
+      "start": "2025-10-01",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-08-30",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2042-08-30",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT06507189",
+      "url": "https://clinicaltrials.gov/study/NCT06507189",
+      "title": "M3AX · Fitness and strength in later life",
+      "officialTitle": "Multidimensional Predictive Modeling to Understand Mechanisms of Exercise Response Heterogeneity in Older Adults",
+      "category": "Exercise",
+      "intervention": "Endurance and resistance exercise",
+      "summary": "Why do people vary in how much their fitness and strength change with exercise?",
+      "eligibility": "Adults free of chronic disease who have not done structured exercise at least twice a week in the last year.",
+      "commitment": "Twelve weeks of exercise, then ten more weeks of training adjusted according to test results. Main measurements at week 23.",
+      "outcome": "Heart and lung fitness and muscle function",
+      "note": "",
+      "conditions": [
+        "Aging",
+        "Aging Well"
+      ],
+      "status": "RECRUITING",
+      "minAge": 60,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Florida Institute for Human and Machine Cognition",
+      "verified": "2026-04",
+      "updated": "2026-08-10",
+      "enrollment": 250,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Florida Institute for Human and Machine Cognition",
+          "city": "Pensacola",
+          "state": "Florida",
+          "country": "United States",
+          "zip": "32502",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Craig Tuggle",
+              "phone": "205-352-6036",
+              "email": "ctuggle@ihmc.org"
+            }
+          ],
+          "geoPoint": {
+            "lat": 30.42131,
+            "lon": -87.21691
+          }
+        },
+        {
+          "facility": "Oklahoma Medical Research Foundation",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States",
+          "zip": "73104",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Ben Miller, PHD",
+              "phone": "405-271-7767",
+              "email": "Benjamin-Miller@omrf.org"
+            }
+          ],
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Craig Tuggle",
+          "phone": "205-352-6036",
+          "email": "ctuggle@ihmc.org"
+        },
+        {
+          "name": "Marcas Bamman, PHD",
+          "phone": "",
+          "email": "mbamman@ihmc.org"
+        }
+      ],
+      "start": "2025-01-27",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2028-07-31",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2029-08-31",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07842094",
+      "url": "https://clinicaltrials.gov/study/NCT07842094",
+      "title": "Balance training to prevent falls",
+      "officialTitle": "Combined Effects of Lifestyle-integrated Functional Exercise and Self-initiated Perturbation-based Balance Training on Postural Stability in Community-dwelling Older Adults: an Assessor-blinded Randomised Controlled Trial",
+      "category": "Exercise",
+      "intervention": "Balance exercises or arm mobility exercises",
+      "summary": "Can integrating balance practice into everyday routines help older adults who feel unsteady or worry about falling?",
+      "eligibility": "People living in the community who speak Cantonese or Mandarin, can walk independently for 30 minutes, and have a recent fall or concerns about balance.",
+      "commitment": "Five 90-minute sessions, two weeks apart. Balance tests at the beginning and after ten weeks.",
+      "outcome": "Balance test score",
+      "note": "",
+      "conditions": [
+        "Fall Prevention in Healthy Aging",
+        "Fall",
+        "Fall Prevention Training",
+        "Postural Control",
+        "Postural Instability",
+        "Balance Control in Elderly"
+      ],
+      "status": "RECRUITING",
+      "minAge": 60,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": false,
+      "sponsor": "The Hong Kong Polytechnic University",
+      "verified": "2026-09",
+      "updated": "2026-10-01",
+      "enrollment": 44,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "The Hong Kong Polytechnic University",
+          "city": "Hung Hom",
+          "state": "Kowloon",
+          "country": "Hong Kong",
+          "zip": "000",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Bryan Tsz Lok Heung, Bsc",
+              "phone": "+852-9210-2491",
+              "email": "26119566r@connect.polyu.hk"
+            }
+          ],
+          "geoPoint": {
+            "lat": 22.30715,
+            "lon": 114.18532
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Bryan Tsz Lok Heung, Bsc",
+          "phone": "+852-9210-2491",
+          "email": "26119566r@connect.poly.hk"
+        }
+      ],
+      "start": "2026-06-12",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2028-12-17",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2029-12-17",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07079982",
+      "url": "https://clinicaltrials.gov/study/NCT07079982",
+      "title": "Grapes and the aging immune system",
+      "officialTitle": "Effects of Freeze-dried Grape Powder on Immune Profiles in Healthy Aging Adults",
+      "category": "Nutrition",
+      "intervention": "Freeze-dried grape powder and comparison powder",
+      "summary": "Researchers are studying whether adding grapes to the diet changes how immune cells respond in laboratory tests.",
+      "eligibility": "Generally healthy adults with a BMI from 18.5 to below 30 who can follow the required food restrictions.",
+      "commitment": "A 13-week study. Each participant drinks a grape powder beverage and a comparison beverage in separate four-week periods.",
+      "outcome": "Release of a marker of inflammation by immune cells",
+      "note": "",
+      "conditions": [
+        "Healthy Aging",
+        "Inflammation"
+      ],
+      "status": "RECRUITING",
+      "minAge": 50,
+      "maxAge": 75,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Connecticut",
+      "verified": "2026-07",
+      "updated": "2026-08-12",
+      "enrollment": 28,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Department of Nutritional Sciences",
+          "city": "Storrs",
+          "state": "Connecticut",
+          "country": "United States",
+          "zip": "06269",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Catherine J Andersen, PhD, RDN",
+              "phone": "860-486-1704",
+              "email": "catherine.andersen@uconn.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 41.80843,
+            "lon": -72.24952
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Catherine J Andersen, PhD, RDN",
+          "phone": "860-486-1704",
+          "email": "catherine.andersen@uconn.edu"
+        }
+      ],
+      "start": "2025-07-25",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-06",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-09",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07477561",
+      "url": "https://clinicaltrials.gov/study/NCT07477561",
+      "title": "INFINITY · Staying independent in Singapore",
+      "officialTitle": "Optimizing INtrinsic Capacity for Functional INdependence and to Impede FrailTY in Older Adults: Adaptation of the WHO-ICOPE for Healthy Ageing in Singapore",
+      "category": "Lifestyle",
+      "intervention": "Frailty screening and individual care referrals",
+      "summary": "Can early identification of frailty and referrals for support help older people stay mobile?",
+      "eligibility": "Singaporean citizens or permanent residents. Residents of sheltered housing or nursing homes are excluded.",
+      "commitment": "Four study visits over two years. Participants receive an assessment and referrals straight away or after a 12-month wait.",
+      "outcome": "Mobility in daily life and uptake of the program",
+      "note": "",
+      "conditions": [
+        "Frailty in Older Adults",
+        "Intrinsic Capacity",
+        "Age-related Functional Decline",
+        "Healthy Ageing"
+      ],
+      "status": "RECRUITING",
+      "minAge": 60,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Sengkang General Hospital",
+      "verified": "2026-04",
+      "updated": "2026-04-17",
+      "enrollment": 600,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Sengkang General Hospital",
+          "city": "Singapore",
+          "state": "",
+          "country": "Singapore",
+          "zip": "",
+          "status": "RECRUITING",
+          "contacts": [],
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Denise Qian Ling Chua",
+          "phone": "6580927146",
+          "email": "infinity.icope@singhealth.com.sg"
+        }
+      ],
+      "start": "2023-07-17",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-06-30",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2028-01-15",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07789080",
+      "url": "https://clinicaltrials.gov/study/NCT07789080",
+      "title": "ALIVE · Group exercise and social connection",
+      "officialTitle": "The ALIVE-Project: Activity, Life Satisfaction, Inclusion, Vitality, Elderly Women",
+      "category": "Exercise",
+      "intervention": "Supervised group exercise or individual exercise",
+      "summary": "Researchers compare two types of fitness club membership and usual activities for women living alone.",
+      "eligibility": "Women in Oslo who have lived alone for at least four months, exercise infrequently and can access participating fitness clubs in Nordre Aker or Vestre Aker.",
+      "commitment": "Sixteen weeks with questionnaires and fitness assessments. The supervised group meets twice weekly during the day.",
+      "outcome": "Loneliness and social isolation",
+      "note": "",
+      "conditions": [
+        "Loneliness",
+        "Social Isolation in Older Adults",
+        "Physical Inactivity",
+        "Healthy Ageing"
+      ],
+      "status": "RECRUITING",
+      "minAge": 75,
+      "maxAge": 100,
+      "sex": "FEMALE",
+      "healthy": true,
+      "sponsor": "Norwegian School of Sport Sciences",
+      "verified": "2026-11",
+      "updated": "2026-11-13",
+      "enrollment": 213,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Norwegian School of Sport Sciences",
+          "city": "Oslo",
+          "state": "Oslo",
+          "country": "Norway",
+          "zip": "0863",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Emilie Dalhaug",
+              "phone": "+47 91708426",
+              "email": "emiliefm@nih.no"
+            }
+          ],
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Emilie Dalhaug",
+          "phone": "+ 47 91708426",
+          "email": "emiliefm@nih.no"
+        }
+      ],
+      "start": "2026-08-30",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-07",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-07",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07596576",
+      "url": "https://clinicaltrials.gov/study/NCT07596576",
+      "title": "SHARP · Personalized plans for healthy aging",
+      "officialTitle": "Sheba Healthspan Research Population (SHARP) Trial",
+      "category": "Lifestyle",
+      "intervention": "Individual health and behavior program",
+      "summary": "Can a tailored health plan change estimates of biological age, thinking skills and physical performance?",
+      "eligibility": "The criteria describe healthy adults over 50. Exclusions include a neurodegenerative disease or chemotherapy or radiation therapy in the past two years.",
+      "commitment": "Initial testing and imaging, blood testing after six months and repeat assessments after a year. The program group also uses a wearable device.",
+      "outcome": "Markers used to estimate biological age",
+      "note": "",
+      "conditions": [
+        "Healthy Aging",
+        "Healthspan",
+        "Biological Age",
+        "Intrinsic Capacity",
+        "Immunaging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 50,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Sheba Medical Center",
+      "verified": "2026-05",
+      "updated": "2026-05-19",
+      "enrollment": 1500,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Sheba Medical Center",
+          "city": "Ramat Gan",
+          "state": "Tel Aviv",
+          "country": "Israel",
+          "zip": "5220001",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Evelyne Bischof, MD PhD",
+              "phone": "00972512504301",
+              "email": "bischofevelyne@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 32.08227,
+            "lon": 34.81065
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "tzipi strauss, MD",
+          "phone": "972526664446",
+          "email": "zipora.strauss@sheba.heath.gov.il"
+        },
+        {
+          "name": "evelyne bischof, MD PhD",
+          "phone": "972512504301",
+          "email": "bischofevelyne@gmail.com"
+        }
+      ],
+      "start": "2024-03-01",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-03-01",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-12-01",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07914270",
+      "url": "https://clinicaltrials.gov/study/NCT07914270",
+      "title": "Pool training and muscle strength",
+      "officialTitle": "Optimization of Aquatic Power Training Dosing Strategies and the Effects of Creatine Supplementation on Functional and Multisystem Adaptations in Older Adults: A Randomized Controlled Trial",
+      "category": "Exercise",
+      "intervention": "Aquatic exercise, creatine or placebo",
+      "summary": "A comparison of water-based exercise programs and creatine supplementation for maintaining physical function.",
+      "eligibility": "Adults who manage daily activities independently, with stable health and no current supervised exercise program. Walking aids are allowed.",
+      "commitment": "Sixteen weeks. Pool training groups exercise for about one hour three times a week. Other groups take creatine or placebo without training.",
+      "outcome": "Body composition, grip strength and leg strength",
+      "note": "",
+      "conditions": [
+        "Aging",
+        "Supplementation",
+        "Exercise"
+      ],
+      "status": "RECRUITING",
+      "minAge": 60,
+      "maxAge": 99,
+      "sex": "ALL",
+      "healthy": false,
+      "sponsor": "University of Valencia",
+      "verified": "2026-10",
+      "updated": "2026-11-03",
+      "enrollment": 100,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Physical activity and Sport Science Faculty",
+          "city": "Valencia",
+          "state": "Valencia",
+          "country": "Spain",
+          "zip": "46010",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Juan Carlos Colado Sánchez, Chair full professor",
+              "phone": "(9639) 83470",
+              "email": "juan.colado@uv.es"
+            }
+          ],
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Juan Carlos Colado Sánchez, Chair full professor",
+          "phone": "(9639) 83470",
+          "email": "juan.colado@uv.es"
+        }
+      ],
+      "start": "2026-10-15",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-04-30",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-05-15",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07672834",
+      "url": "https://clinicaltrials.gov/study/NCT07672834",
+      "title": "Resistance bands for strength and balance",
+      "officialTitle": "Muscle Function Response to Resistance Band Training in Older Adults With Impaired Muscle Power",
+      "category": "Exercise",
+      "intervention": "Resistance band exercises and fitness advice",
+      "summary": "Can a simple exercise program or personalized fitness advice affect balance in people with low muscle power?",
+      "eligibility": "A timed chair test screens for low muscle power. Exclusions include known neurological conditions, musculoskeletal injuries and advice to avoid strenuous exercise.",
+      "commitment": "Fitness tests after 12 weeks. The exercise groups use resistance bands twice a week. Other groups receive advice alone or continue their usual activities.",
+      "outcome": "Balance and time needed to stand up from a chair",
+      "note": "",
+      "conditions": [
+        "Ageing"
+      ],
+      "status": "RECRUITING",
+      "minAge": 50,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Brunel University",
+      "verified": "2026-06",
+      "updated": "2026-07-01",
+      "enrollment": 104,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Department of Sport, Health, and Exercise Sciences",
+          "city": "London",
+          "state": "",
+          "country": "United Kingdom",
+          "zip": "UB8 3PH",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Laura Hills, Doctor of Philosophy",
+              "phone": "+44 (0)1895 267369",
+              "email": "Laura.hills@brunel.ac.uk"
+            }
+          ],
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Daniel C Low, Doctor of Philosophy",
+          "phone": "+44 01895 268931",
+          "email": "Daniel.low@brunel.ac.uk"
+        }
+      ],
+      "start": "2024-06-02",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-07-31",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-10-30",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT05597124",
+      "url": "https://clinicaltrials.gov/study/NCT05597124",
+      "title": "Dance, strength and memory in Black older adults",
+      "officialTitle": "Determinants of Individual Differences in the Efficacy of Aerobic Exercise to Improve Brain Health and Reduce Alzheimer's Disease Risk in Older African Americans",
+      "category": "Exercise",
+      "intervention": "Dance fitness or strength and balance classes",
+      "summary": "How do two kinds of exercise affect learning and brain activity in older Black adults?",
+      "eligibility": "Participants must identify as Black or African American, understand English, walk without aids, have low activity levels and meet screening criteria.",
+      "commitment": "Three one-hour classes a week for 24 weeks. Assessments include brain scans, thinking tests and blood collection.",
+      "outcome": "Learning tasks and MRI measures of brain activity",
+      "note": "",
+      "conditions": [
+        "Aging",
+        "Alzheimer Disease",
+        "Healthy Aging",
+        "Cognitive Change"
+      ],
+      "status": "RECRUITING",
+      "minAge": 60,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Rutgers, The State University of New Jersey",
+      "verified": "2026-02",
+      "updated": "2026-02-20",
+      "enrollment": 280,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Rutgers, The State University of New Jersey - Newark campus",
+          "city": "Newark",
+          "state": "New Jersey",
+          "country": "United States",
+          "zip": "07102",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Lisa Haber-Chalom",
+              "phone": "",
+              "email": "lhchalom@newark.rutgers.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 40.73566,
+            "lon": -74.17237
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Bernadette A. Fausto, PhD",
+          "phone": "(973) 944-0775",
+          "email": "bernadette.fausto@rutgers.edu"
+        },
+        {
+          "name": "Jennifer Greene, MPH",
+          "phone": "(973) 353-2257",
+          "email": "jag644@rutgers.edu"
+        }
+      ],
+      "start": "2023-04-20",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-06-01",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-08-31",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07110896",
+      "url": "https://clinicaltrials.gov/study/NCT07110896",
+      "title": "Gut bacteria, stress and memory",
+      "officialTitle": "A Randomized, Placebo-controlled, Double-blind Clinical Study to Evaluate the Effect of Humiome® Post LB on Stress, Anxiety, and Cognition in Aging Adults",
+      "category": "Nutrition",
+      "intervention": "Inactivated lactic acid bacteria or placebo",
+      "summary": "Does taking a preparation made from inactive bacteria affect stress in adults with memory concerns?",
+      "eligibility": "Generally healthy adults with mild to moderate memory complaints, a BMI of 18.5–32 and a qualifying questionnaire score.",
+      "commitment": "Daily capsules for 90 days. Participants keep their usual diet and exercise habits and answer questionnaires.",
+      "outcome": "Change in self-reported stress",
+      "note": "",
+      "conditions": [
+        "Healthy Aging"
+      ],
+      "status": "RECRUITING",
+      "minAge": 50,
+      "maxAge": 75,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "dsm-firmenich Switzerland AG",
+      "verified": "2026-03",
+      "updated": "2026-11-06",
+      "enrollment": 236,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Biofortis",
+          "city": "Paris",
+          "state": "",
+          "country": "France",
+          "zip": "75012",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Stéphanie Cavigioli, dr",
+              "phone": "+33 (0)1 45 84 44 57",
+              "email": "stephanie.cavigioli@biofortis.fr"
+            },
+            {
+              "name": "Basile Frilley",
+              "phone": "+33 2 40 20 57 99",
+              "email": "basile.frilley@biofortis.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Biofortis",
+          "city": "Saint-Herblain",
+          "state": "",
+          "country": "France",
+          "zip": "44800",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Stéphanie Cavigioli, dr",
+              "phone": "+33 (0)1 45 84 44 57",
+              "email": "stephanie.cavigioli@biofortis.fr"
+            },
+            {
+              "name": "Basile Frilley",
+              "phone": "+33 2 40 20 57 99",
+              "email": "basile.frilley@biofortis.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 47.21154,
+            "lon": -1.651
+          }
+        },
+        {
+          "facility": "analyze & realize GmbH",
+          "city": "Berlin",
+          "state": "",
+          "country": "Germany",
+          "zip": "10369",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Liana Vismane, Dr.",
+              "phone": "+493040008122",
+              "email": "lvismane@a-r.com"
+            },
+            {
+              "name": "Natalie Doberstein",
+              "phone": "+493040008156",
+              "email": "ndoberstein@a-r.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Liana Vismane, DR",
+          "phone": "+493040008122",
+          "email": "lvismane@a-r.com"
+        },
+        {
+          "name": "Natalie Doberstein",
+          "phone": "+493040008156",
+          "email": "ndoberstein@a-r.com"
+        }
+      ],
+      "start": "2025-08-01",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2027-02",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-02",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07524478",
+      "url": "https://clinicaltrials.gov/study/NCT07524478",
+      "title": "Smartphone support for healthy habits",
+      "officialTitle": "Efficacy and Scalability of a Multi-domain Digital Health Intervention Via Smartphone Application and Wearable Data: A Randomized Controlled Trial in Healthy Elderly Population",
+      "category": "Lifestyle",
+      "intervention": "Smartphone app and wearable activity tracker",
+      "summary": "A trial of a smartphone program that uses sleep, activity and nutrition information to support healthy routines.",
+      "eligibility": "Participants must be able to use a smartphone and Fitbit. Dementia and conditions preventing regular exercise are exclusions.",
+      "commitment": "Six months with assessments at the beginning and end. The intervention includes daily conversations with an app.",
+      "outcome": "Change in thinking skills",
+      "note": "",
+      "conditions": [
+        "Healthy Longevity"
+      ],
+      "status": "RECRUITING",
+      "minAge": 65,
+      "maxAge": 93,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "Tatsuhiro Hisatsune",
+      "verified": "2026-04",
+      "updated": "2026-04-16",
+      "enrollment": 300,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "GSFS, The University of Tokyo",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "country": "Japan",
+          "zip": "2778562",
+          "status": "RECRUITING",
+          "contacts": [
+            {
+              "name": "Tatsuhiro Hisatsune",
+              "phone": "+81471363632",
+              "email": "HISATSUNE@EDU.K.U-TOKYO.AC.JP"
+            }
+          ],
+          "geoPoint": {
+            "lat": 35.86224,
+            "lon": 139.97732
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Tatsuhiro Hisatsune",
+          "phone": "+81471363632",
+          "email": "hisatsune@edu.k.u-tokyo.ac.jp"
+        }
+      ],
+      "start": "2026-03-10",
+      "startType": "ACTUAL",
+      "primaryCompletion": "2026-12-31",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-12-31",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07812792",
+      "url": "https://clinicaltrials.gov/study/NCT07812792",
+      "title": "A fatty acid and red blood cell health",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled Trial to Evaluate the Effects and Impacts of Supplemental Pentadecanoic Acid on Red Blood Cell Health and Activity and Predicted Biological Age in Healthy Older Adults",
+      "category": "Supplements",
+      "intervention": "Pentadecanoic acid (C15:0) or placebo",
+      "summary": "Researchers are testing whether a fatty acid supplement changes blood cell measurements and estimates of biological age.",
+      "eligibility": "Generally healthy adults with a BMI of 18.5–34.9 and stable medication for at least three months. Overnight fasting is required.",
+      "commitment": "Daily capsules for about 12 weeks. The team measures changes in blood samples.",
+      "outcome": "Variation in the size of red blood cells",
+      "note": "",
+      "conditions": [
+        "Red Blood Cell Health",
+        "Biological Aging",
+        "Healthy Aging"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "minAge": 55,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "ReCellience15, Inc",
+      "verified": "2026-09",
+      "updated": "2026-10-05",
+      "enrollment": 93,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Apex Trials",
+          "city": "Guelph",
+          "state": "Ontario - on",
+          "country": "Canada",
+          "zip": "N1G 0B4",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Ann Anton",
+              "phone": "519-341-3366 ext. 120",
+              "email": "aanton@apextrials.com"
+            },
+            {
+              "name": "Mariya Chalaskanova",
+              "phone": "519-546-5359",
+              "email": "mchalashkanova@apextrials.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.54594,
+            "lon": -80.25599
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Jevaneeh Rubio",
+          "phone": "519-341-3367",
+          "email": "jrubio@nutrasource.ca"
+        },
+        {
+          "name": "Stephanie Recker",
+          "phone": "519-341-3367 ext. 109",
+          "email": "srecker@nutrasource.ca"
+        }
+      ],
+      "start": "2027-01",
+      "startType": "ESTIMATED",
+      "primaryCompletion": "2027-06",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2027-06",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07923630",
+      "url": "https://clinicaltrials.gov/study/NCT07923630",
+      "title": "VITAL-H · Maintaining physical function",
+      "officialTitle": "Validation & Intervention Testing for Aging, Longevity and Healthspan (VITAL-H)",
+      "category": "Medication",
+      "intervention": "Dapagliflozin, semaglutide or placebo",
+      "summary": "Researchers are comparing two medications with placebo to see if they affect physical function as people age.",
+      "eligibility": "Community residents with a BMI of 20–40. Criteria include restrictions on diabetes, medications and recent participation in other intervention studies.",
+      "commitment": "Three years of treatment and another six months of observation, including tests of movement and fitness.",
+      "outcome": "A score based on balance, walking and rising from a chair",
+      "note": "The registered treatment groups differ from the original funding announcement. This listing follows the study registry.",
+      "conditions": [
+        "Aging",
+        "Functional Decline"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "minAge": 60,
+      "maxAge": 75,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "The University of Texas Health Science Center at San Antonio",
+      "verified": "2026-11",
+      "updated": "2026-11-06",
+      "enrollment": 1200,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "Texas Diabetes Institute",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "78207",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Renata Belfort De Aguiar, MD, PhD",
+              "phone": "210 -358 -7229",
+              "email": "belfortda@uthscsa.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "San Antonio Food Bank",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "78227",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Shreya Rao, MD",
+              "phone": "210 567 4600",
+              "email": "raos4@uthscsa.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Barshop Institute Mobile Research Clinic",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "78229",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Shreya Rao, MD",
+              "phone": "210 567 4600",
+              "email": "raos4@uthscsa.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Sam and Ann Barshop Institute for Longevity & Aging Studies",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "78229",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Tiffany Cortes, MD",
+              "phone": "210 450 8998",
+              "email": "cortest@uthscsa.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "South Texas Veterans Health Care System",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "zip": "78229",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Dean L Jr. Kellogg, MD, PhD",
+              "phone": "210 617 5311",
+              "email": "KelloggD@uthscsa.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Elena Volpi, MD, PhD",
+          "phone": "(210) 562- 6139",
+          "email": "volpi@uthscsa.edu"
+        },
+        {
+          "name": "Eloisa Martinez",
+          "phone": "210-562-5078",
+          "email": "martineze42@uthscsa.edu"
+        }
+      ],
+      "start": "2027-01",
+      "startType": "ESTIMATED",
+      "primaryCompletion": "2030-12",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2031-02",
+      "completionType": "ESTIMATED"
+    },
+    {
+      "id": "NCT07871162",
+      "url": "https://clinicaltrials.gov/study/NCT07871162",
+      "title": "Fisetin and blood vessel function",
+      "officialTitle": "Targeting Cellular Senescence With Fisetin for Improving Vascular Endothelial Function in Older Adults",
+      "category": "Supplements",
+      "intervention": "Fisetin or placebo",
+      "summary": "A study of blood vessel function and cellular aging in older adults.",
+      "eligibility": "BMI below 40 and stable weight. Women must be postmenopausal. The team screens for conditions that would make participation unsafe.",
+      "commitment": "Six short periods of supplement or placebo use, separated by two weeks. The main assessment is at three months.",
+      "outcome": "Change in function of the blood vessel lining",
+      "note": "",
+      "conditions": [
+        "Aging",
+        "Endothelial Dysfunction",
+        "Cellular Senescence"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "minAge": 65,
+      "maxAge": null,
+      "sex": "ALL",
+      "healthy": true,
+      "sponsor": "University of Colorado, Boulder",
+      "verified": "2026-10",
+      "updated": "2026-10-15",
+      "enrollment": 136,
+      "enrollmentType": "ESTIMATED",
+      "locations": [
+        {
+          "facility": "University of Colorado Boulder",
+          "city": "Boulder",
+          "state": "Colorado",
+          "country": "United States",
+          "zip": "80309",
+          "status": "",
+          "contacts": [
+            {
+              "name": "Sarah Haydu",
+              "phone": "303-735-6410",
+              "email": "fisetintrial@colorado.edu"
+            }
+          ],
+          "geoPoint": {
+            "lat": 40.01499,
+            "lon": -105.27055
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sarah Haydu",
+          "phone": "303-735-6410",
+          "email": "fisetintrial@colorado.edu"
+        }
+      ],
+      "start": "2026-11",
+      "startType": "ESTIMATED",
+      "primaryCompletion": "2031-03",
+      "primaryCompletionType": "ESTIMATED",
+      "completion": "2031-06",
+      "completionType": "ESTIMATED"
+    }
+  ],
+  "reviewQueue": []
+}
