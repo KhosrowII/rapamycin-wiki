@@ -1,24 +1,24 @@
 {
   "source": "ClinicalTrials.gov",
-  "asOf": "2026-12-22",
-  "registryTimestamp": "2026-12-22T10:00:05",
-  "fetchedAt": "2026-12-27T19:44:19+00:00",
+  "asOf": "2026-12-28",
+  "registryTimestamp": "2026-12-28T10:00:05",
+  "fetchedAt": "2026-12-29T00:11:25+00:00",
   "counts": {
-    "rawRecords": 492,
+    "rawRecords": 494,
     "guides": 25,
-    "registryOnly": 387,
-    "total": 412,
-    "recruiting": 311,
-    "upcoming": 101,
-    "sites": 529,
-    "recruitingSites": 368,
+    "registryOnly": 389,
+    "total": 414,
+    "recruiting": 312,
+    "upcoming": 102,
+    "sites": 531,
+    "recruitingSites": 369,
     "countries": 49,
     "awaitingReview": 0
   },
   "reviewQueue": [],
   "sha256": {
     "selection.json": "ace8bdfa3a63ee375b3ec641e7ae0cd1c8882de2fa93079fda37c1bd693491ec",
-    "trials.json": "660c9bd28b3d195c815e032fb95ef517a03cf60e986c3d86c3b03b76acbb1096",
-    "discovery.json": "6180cfd608510038aed02e89cb2be695f2ff8a88311d7ef0148ec3b4c86e200f"
+    "trials.json": "c92550fed9009cf3b0847b2a2a236a951001c5740fd8e910f9b6f93d4ed0bb13",
+    "discovery.json": "f2ead853bc7d1466e4da7c86f8b784db25c8dd8bae09c72366dbca16757bfe4c"
   }
 }
