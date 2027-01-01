@@ -2,7 +2,7 @@
   "source": "ClinicalTrials.gov",
   "asOf": "2026-12-29",
   "registryTimestamp": "2026-12-29T10:00:05",
-  "fetchedAt": "2026-12-31T21:23:14+00:00",
+  "fetchedAt": "2027-01-01T21:41:35+00:00",
   "counts": {
     "rawRecords": 494,
     "guides": 25,
@@ -18,7 +18,7 @@
   "reviewQueue": [],
   "sha256": {
     "selection.json": "ace8bdfa3a63ee375b3ec641e7ae0cd1c8882de2fa93079fda37c1bd693491ec",
-    "trials.json": "f2a15ba1c45f517d4e662404f45d25c6e7aaccfca5ad060d89d290e4a685ba34",
+    "trials.json": "8693da96a4b595a861c1b0521d2a8229e7fc4c200ac88c204e424636366e5262",
     "discovery.json": "4b139162d7d31816e55bbd6708c10d02cc96b1dc17bd127d969e5d3aa15b23e0"
   }
 }
